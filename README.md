@@ -1,4 +1,6 @@
 # Starhall Tarot MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dldkhy-starhall-tarot-mcp-411b50dc/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dldkhy-starhall-tarot-mcp-411b50dc)
+
 
 Free, zero-auth public **Model Context Protocol (MCP)** server for authentic **1909 Rider-Waite-Smith** 78-card tarot readings, card meanings, 3,003 card combinations, and Mary K. Greer Tarot Birth Card & 2027 Universal Justice Year readings — in **English (`en`)** and **Traditional Chinese (`zh-hant`)**.
 
