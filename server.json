@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.dldkhy/starhall-tarot-mcp",
+  "title": "Starhall Tarot — 1909 Rider-Waite-Smith Tarot MCP",
+  "description": "Free zero-auth 1909 Rider-Waite Tarot MCP: draws, 78 cards, 3,003 pairs & birth cards (EN/ZH-Hant).",
+  "version": "1.0.0",
+  "websiteUrl": "https://starhalltarot.com/mcp",
+  "repository": {
+    "url": "https://github.com/dldkhy/starhall-tarot-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://starhalltarot.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://starhalltarot.com/api/mcp"
+    }
+  ]
+}
